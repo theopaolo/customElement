@@ -1,0 +1,11 @@
+{
+  "scripts": {
+    "predev": "bun scripts/generate-styles.ts",
+    "dev": "bun --hot server.ts",
+    "build": "bun build --target=bun server.ts"
+  },
+  "dependencies": {
+    "lit": "^3.3.2",
+    "piloti": "^1.0.3"
+  }
+}

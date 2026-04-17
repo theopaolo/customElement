@@ -1,0 +1,113 @@
+/* ============================================
+   Responsive Utilities - Auto-generated
+   Config: piloti.config.json
+   ============================================ */
+
+/* sm: (min-width: 640px) */
+@media (min-width: 640px) {
+  .sm\:m-0 { margin: var(--spacing-0); }
+  .sm\:m-1 { margin: var(--spacing-1); }
+  .sm\:m-2 { margin: var(--spacing-2); }
+  .sm\:m-4 { margin: var(--spacing-4); }
+  .sm\:m-6 { margin: var(--spacing-6); }
+  .sm\:m-8 { margin: var(--spacing-8); }
+  .sm\:p-0 { padding: var(--spacing-0); }
+  .sm\:p-1 { padding: var(--spacing-1); }
+  .sm\:p-2 { padding: var(--spacing-2); }
+  .sm\:p-4 { padding: var(--spacing-4); }
+  .sm\:p-6 { padding: var(--spacing-6); }
+  .sm\:p-8 { padding: var(--spacing-8); }
+  .sm\:font-sm { font-size: var(--fontSize-sm); }
+  .sm\:font-base { font-size: var(--fontSize-base); }
+  .sm\:font-xl { font-size: var(--fontSize-xl); }
+  .sm\:font-2xl { font-size: var(--fontSize-2xl); }
+  .sm\:font-3xl { font-size: var(--fontSize-3xl); }
+  .sm\:font-4xl { font-size: var(--fontSize-4xl); }
+  .sm\:d-flex { display: flex; }
+  .sm\:d-grid { display: grid; }
+  .sm\:d-block { display: block; }
+  .sm\:d-inline { display: inline; }
+  .sm\:d-none { display: none; }
+}
+
+/* md: (min-width: 768px) */
+@media (min-width: 768px) {
+  .md\:m-0 { margin: var(--spacing-0); }
+  .md\:m-1 { margin: var(--spacing-1); }
+  .md\:m-2 { margin: var(--spacing-2); }
+  .md\:m-4 { margin: var(--spacing-4); }
+  .md\:m-6 { margin: var(--spacing-6); }
+  .md\:m-8 { margin: var(--spacing-8); }
+  .md\:p-0 { padding: var(--spacing-0); }
+  .md\:p-1 { padding: var(--spacing-1); }
+  .md\:p-2 { padding: var(--spacing-2); }
+  .md\:p-4 { padding: var(--spacing-4); }
+  .md\:p-6 { padding: var(--spacing-6); }
+  .md\:p-8 { padding: var(--spacing-8); }
+  .md\:font-sm { font-size: var(--fontSize-sm); }
+  .md\:font-base { font-size: var(--fontSize-base); }
+  .md\:font-xl { font-size: var(--fontSize-xl); }
+  .md\:font-2xl { font-size: var(--fontSize-2xl); }
+  .md\:font-3xl { font-size: var(--fontSize-3xl); }
+  .md\:font-4xl { font-size: var(--fontSize-4xl); }
+  .md\:d-flex { display: flex; }
+  .md\:d-grid { display: grid; }
+  .md\:d-block { display: block; }
+  .md\:d-inline { display: inline; }
+  .md\:d-none { display: none; }
+}
+
+/* lg: (min-width: 1024px) */
+@media (min-width: 1024px) {
+  .lg\:m-0 { margin: var(--spacing-0); }
+  .lg\:m-1 { margin: var(--spacing-1); }
+  .lg\:m-2 { margin: var(--spacing-2); }
+  .lg\:m-4 { margin: var(--spacing-4); }
+  .lg\:m-6 { margin: var(--spacing-6); }
+  .lg\:m-8 { margin: var(--spacing-8); }
+  .lg\:p-0 { padding: var(--spacing-0); }
+  .lg\:p-1 { padding: var(--spacing-1); }
+  .lg\:p-2 { padding: var(--spacing-2); }
+  .lg\:p-4 { padding: var(--spacing-4); }
+  .lg\:p-6 { padding: var(--spacing-6); }
+  .lg\:p-8 { padding: var(--spacing-8); }
+  .lg\:font-sm { font-size: var(--fontSize-sm); }
+  .lg\:font-base { font-size: var(--fontSize-base); }
+  .lg\:font-xl { font-size: var(--fontSize-xl); }
+  .lg\:font-2xl { font-size: var(--fontSize-2xl); }
+  .lg\:font-3xl { font-size: var(--fontSize-3xl); }
+  .lg\:font-4xl { font-size: var(--fontSize-4xl); }
+  .lg\:d-flex { display: flex; }
+  .lg\:d-grid { display: grid; }
+  .lg\:d-block { display: block; }
+  .lg\:d-inline { display: inline; }
+  .lg\:d-none { display: none; }
+}
+
+/* xl: (min-width: 1280px) */
+@media (min-width: 1280px) {
+  .xl\:m-0 { margin: var(--spacing-0); }
+  .xl\:m-1 { margin: var(--spacing-1); }
+  .xl\:m-2 { margin: var(--spacing-2); }
+  .xl\:m-4 { margin: var(--spacing-4); }
+  .xl\:m-6 { margin: var(--spacing-6); }
+  .xl\:m-8 { margin: var(--spacing-8); }
+  .xl\:p-0 { padding: var(--spacing-0); }
+  .xl\:p-1 { padding: var(--spacing-1); }
+  .xl\:p-2 { padding: var(--spacing-2); }
+  .xl\:p-4 { padding: var(--spacing-4); }
+  .xl\:p-6 { padding: var(--spacing-6); }
+  .xl\:p-8 { padding: var(--spacing-8); }
+  .xl\:font-sm { font-size: var(--fontSize-sm); }
+  .xl\:font-base { font-size: var(--fontSize-base); }
+  .xl\:font-xl { font-size: var(--fontSize-xl); }
+  .xl\:font-2xl { font-size: var(--fontSize-2xl); }
+  .xl\:font-3xl { font-size: var(--fontSize-3xl); }
+  .xl\:font-4xl { font-size: var(--fontSize-4xl); }
+  .xl\:d-flex { display: flex; }
+  .xl\:d-grid { display: grid; }
+  .xl\:d-block { display: block; }
+  .xl\:d-inline { display: inline; }
+  .xl\:d-none { display: none; }
+}
+
